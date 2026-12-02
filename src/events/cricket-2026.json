@@ -934,6 +934,15 @@
       "date": "26 Nov 2026",
       "time": "12-26 PM",
       "remarks": "Google pay payment"
+    },
+    {
+      "name": "Aadhvika Singh",
+      "sourceSheet": "Total Receipts",
+      "flat": "B-403",
+      "amount": "300",
+      "date": "27 Nov 2026",
+      "time": "10:10 AM",
+      "remarks": "Audience T-shirt Payment"
     }
   ],
   "ownerContributions": [
@@ -1048,12 +1057,20 @@
       "amount": "10000",
       "paidTo": "Nehalee Shedekar",
       "remarks": "T-Shirt Vendor"
+    },
+    {
+      "sourceSheet": "Total Expenses",
+      "date": "30 Nov 2026",
+      "item": "Auction Vada Pav Payment",
+      "amount": "1360",
+      "paidTo": "Chetan Patil",
+      "remarks": "He paid to Vada Pav Vendor"
     }
   ],
   "totals": {
-    "contributions": 50757,
+    "contributions": 51057,
     "ownerContributions": 50000,
     "stallFees": 0,
-    "expenses": 20259
+    "expenses": 21619
   }
 }
