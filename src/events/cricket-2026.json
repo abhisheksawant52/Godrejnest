@@ -943,6 +943,42 @@
       "date": "27 Nov 2026",
       "time": "10:10 AM",
       "remarks": "Audience T-shirt Payment"
+    },
+    {
+      "name": "Siddharth Desai",
+      "sourceSheet": "Total Receipts",
+      "flat": "C-3801",
+      "amount": "10000",
+      "date": "12 Dec 2026",
+      "time": "8:20 PM",
+      "remarks": "Cash Sponsorship"
+    },
+    {
+      "name": "Snigdha Kadam",
+      "sourceSheet": "Total Receipts",
+      "flat": "C-3705",
+      "amount": "300",
+      "date": "12 Dec 2026",
+      "time": "9:59 PM",
+      "remarks": "Audience T-shirt Payment"
+    },
+    {
+      "name": "Sanjay Bajaj",
+      "sourceSheet": "Total Receipts",
+      "flat": "C-1705",
+      "amount": "5000",
+      "date": "14 Dec 2026",
+      "time": "1:41 PM",
+      "remarks": "Morning snack sponsorship"
+    },
+    {
+      "name": "Funds from Navratri",
+      "sourceSheet": "Total Receipts",
+      "flat": "",
+      "amount": "1100",
+      "date": "15 Dec 2026",
+      "time": "",
+      "remarks": "Contribution funds received on Vinita account transfered to cultural team"
     }
   ],
   "ownerContributions": [
@@ -1065,12 +1101,84 @@
       "amount": "1360",
       "paidTo": "Chetan Patil",
       "remarks": "He paid to Vada Pav Vendor"
+    },
+    {
+      "sourceSheet": "Total Expenses",
+      "date": "11 Dec 2026",
+      "item": "Diwali Light Payment Manoj",
+      "amount": "10000",
+      "paidTo": "Manoj Decorators",
+      "remarks": "PWC team had asked cultural team for lighting payment as special gestures"
+    },
+    {
+      "sourceSheet": "Total Expenses",
+      "date": "12 Dec 2026",
+      "item": "Payment for Trophies and Bat Ball Box",
+      "amount": "13375",
+      "paidTo": "Paid to Mangesh",
+      "remarks": "As he has paid to Gio Trophies Mira Road"
+    },
+    {
+      "sourceSheet": "Total Expenses",
+      "date": "13 Dec 2026",
+      "item": "Water bottle",
+      "amount": "2112",
+      "paidTo": "Paid to Mahalaxmi dairy",
+      "remarks": "Paid by Google Pay"
+    },
+    {
+      "sourceSheet": "Total Expenses",
+      "date": "13 Dec 2026",
+      "item": "Umpire Payment",
+      "amount": "2400",
+      "paidTo": "Paid to Bajrangi Yadav",
+      "remarks": "Umpire payment"
+    },
+    {
+      "sourceSheet": "Total Expenses",
+      "date": "14 Dec 2026",
+      "item": "Snack box Morning Payment",
+      "amount": "7830",
+      "paidTo": "Paid to maloba Sweets",
+      "remarks": "Google pay"
+    },
+    {
+      "sourceSheet": "Total Expenses",
+      "date": "14 Dec 2026",
+      "item": "Turf Final Payment",
+      "amount": "14000",
+      "paidTo": "Paid to Shivkumar umashankar Mail",
+      "remarks": "Google pay"
+    },
+    {
+      "sourceSheet": "Total Expenses",
+      "date": "14 Dec 2026",
+      "item": "T-shirt final payment",
+      "amount": "18860",
+      "paidTo": "Paid to Mangesh Mathe",
+      "remarks": "Since he has paid to T-shirt Vendor OM Ganesh Sports"
+    },
+    {
+      "sourceSheet": "Total Expenses",
+      "date": "14 Dec 2026",
+      "item": "Decorator final payment auction + Turf",
+      "amount": "7400",
+      "paidTo": "Paid to Manoj Naik",
+      "remarks": "Google pay"
+    },
+    {
+      "sourceSheet": "Total Expenses",
+      "date": "14 Dec 2026",
+      "item": "Water bottle",
+      "amount": "349",
+      "paidTo": "Paid to Deepak Biyani",
+      "remarks": "Since he has paid to vendor"
     }
   ],
   "totals": {
-    "contributions": 51057,
+    "contributions": 67457,
     "ownerContributions": 50000,
     "stallFees": 0,
-    "expenses": 21619
+    "expenses": 97945
   }
 }
